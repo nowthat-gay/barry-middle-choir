@@ -1,0 +1,9 @@
+body {
+    font-family:'Times New Roman', Times, serif;
+}
+h1 {
+    font-size: 4vw;
+    color: white;
+    text-align: center;
+    background-color: firebrick;
+}
