@@ -78,6 +78,32 @@ h1 {
     line-height: 1.5;
 }
 
+.announcements {
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 2rem;
+    margin: 2rem auto;
+    max-width: 900px;
+    border-radius: 8px;
+}
+
+.announcements h3 {
+    font-size: 2.5vw;
+    text-align: center;
+    margin-bottom: 1rem;
+    margin-top: 0;
+}
+
+.announcement-list {
+    list-style: none;
+    padding: 0;
+    font-size: 2vw;
+}
+
+.announcement-list li {
+    margin: 0.75rem 0;
+    text-align: center;
+}
+
 .latest {
     background-color: rgba(255, 255, 255, 0.15);
     padding: 2rem;
@@ -99,26 +125,7 @@ h1 {
     line-height: 1.5;
 }
 
-.video-wrapper {
-    position: relative;
-    width: 100%;
-    max-width: 900px;
-    margin: 2rem auto;
-    padding-bottom: 56.25%;
-    height: 0;
-}
-
-.video-wrapper iframe {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    border: none;
-}
-
 footer {
-    background-color: firebrick;
     color: white;
     text-align: center;
     padding: 0.5rem 1rem;
@@ -145,5 +152,5 @@ footer a:hover {
 
 footer h2 {
     margin: 0.5rem 0;
-    font-size: 2.2vw
+    font-size: 2.2vw;
 }
